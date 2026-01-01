@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModernStore | Premium Essentials</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo">MODERN<span>.</span></a>
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#products">Collection</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn search-trigger"><i class="ri-search-line"></i></button>
+                <button id="cart-btn" class="icon-btn" aria-label="Open Cart">
+                    <i class="ri-shopping-bag-3-line"></i>
+                    <span id="cart-count" class="badge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Elevate Your <br>Everyday</h1>
+                <p>Discover a curated collection of premium essentials designed for modern living. Quality meets
+                    aesthetic in every detail.</p>
+                <a href="#products" class="btn primary-btn">Explore Collection</a>
+            </div>
+            <!-- The image is now set via CSS or HTML img tag, style.css uses absolute positioning for this img class -->
+            <img src="header-bg.png" alt="Premium Shopping Cart" class="hero-bg-img">
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="container">
+            <div class="section-header">
+                <h2>New Arrivals</h2>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="watches">Watches</button>
+                    <button class="filter-btn" data-filter="jewelry">Jewelry</button>
+                    <button class="filter-btn" data-filter="accessories">Accessories</button>
+                </div>
+            </div>
+
+            <div id="product-grid" class="product-grid">
+                <!-- Products will be injected here by JS -->
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=1200"
+                            alt="Modern Store Interior" class="about-img">
+                    </div>
+                    <div class="about-text">
+                        <h2>Our Story</h2>
+                        <p>At ModernStore, we believe that luxury lies in simplicity. Founded in 2024, our mission is to
+                            bring you products that blend timeless design with exceptional functionality.</p>
+                        <p>Every item in our collection is handpicked to ensure it meets our rigorous standards of
+                            quality and aesthetics. We are more than just a store; we are a lifestyle.</p>
+                        <a href="#" class="btn primary-btn">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background-color: #F8F9FA; padding: 4rem 0; text-align: center; border-top: 1px solid #E5E5E5;">
+        <div class="container">
+            <a href="#" class="logo" style="margin-bottom: 1.5rem; display: inline-block;">MODERN<span>.</span></a>
+            <p style="color: #666; margin-bottom: 2rem;">Experiencing the art of living.</p>
+            <div style="display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 2rem;">
+                <a href="#" style="color: #1A1A1A; font-size: 1.25rem;"><i class="ri-instagram-line"></i></a>
+                <a href="#" style="color: #1A1A1A; font-size: 1.25rem;"><i class="ri-twitter-x-line"></i></a>
+                <a href="#" style="color: #1A1A1A; font-size: 1.25rem;"><i class="ri-facebook-fill"></i></a>
+            </div>
+            <p style="color: #999; font-size: 0.85rem;">&copy; 2024 ModernStore. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-overlay" class="cart-overlay"></div>
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="close-cart" class="icon-btn"><i class="ri-close-line"></i></button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Cart items will be injected here -->
+            <div class="empty-cart-msg">Your cart is empty.</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn primary-btn block-btn">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
